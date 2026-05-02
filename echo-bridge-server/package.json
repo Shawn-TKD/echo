@@ -1,0 +1,13 @@
+{
+  "name": "echo-bridge-server",
+  "version": "0.1.0",
+  "description": "Local HTTP bridge for Echo extension — let any agent command your browser.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
